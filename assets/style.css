@@ -70,3 +70,39 @@ html{scroll-padding-top:92px}body{overflow-x:hidden}
 
 /* Full-resolution photographs: preserve portrait composition and avoid stretching. */
 .gallery-card{aspect-ratio:3/4}.gallery-card img{object-position:center}.portrait-frame img{object-position:center}.gallery-card .photo-link{height:100%}@media(min-width:900px){.gallery-grid{max-width:1000px;margin-inline:auto}}
+
+/* V4: compact header, location, single-row hero actions and less visual obstruction */
+.top .language-menu{margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;min-width:0;flex:none}
+.top .language-menu[open]{margin:0;padding:0;border:0;background:transparent}
+.top .language-trigger{margin:0;min-height:40px;padding:8px 10px;border-radius:10px}
+.top .language-trigger:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+.top .language-pop{inset-inline-end:0;top:calc(100% + 9px);max-width:calc(100vw - 24px)}
+.top .nav{min-height:68px;gap:12px}
+.top .controls{gap:7px;flex-shrink:0}
+.hero-location{display:flex;align-items:flex-start;gap:9px;color:#ffc28b;font-size:13px;font-weight:650;line-height:1.55;text-decoration:none;width:fit-content;max-width:100%}
+.hero-location svg{width:18px;height:18px;flex:none;margin-top:3px;color:var(--orange)}
+.hero-location .loc-lines{display:flex;flex-wrap:wrap;column-gap:9px;row-gap:2px}
+.hero-location .loc-city{white-space:nowrap}
+.hero-location .loc-street{color:#d2bba5;font-size:.92em;font-weight:500}
+.hero-location .loc-street:before{content:"·";margin-inline-end:8px;color:#e8a465}
+.hero-location:hover .loc-street{text-decoration:underline;text-underline-offset:3px}
+.hero-grid{padding-block:52px 40px;min-height:590px;gap:clamp(16px,3vw,45px)}
+.hero h1{margin-top:19px;margin-bottom:12px}
+.hero p{margin-block:17px 23px}
+.hero .actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%;max-width:455px;margin-top:21px}
+.hero .actions .btn{min-width:0;min-height:44px;padding:10px 8px;gap:6px;line-height:1.35;font-size:13px;font-weight:700;border-radius:10px;text-align:center;white-space:nowrap}
+.hero .actions .btn svg{width:19px;height:19px;flex-shrink:0}
+.hero .actions .btn span{min-width:0}
+.tech-stage{min-height:480px}
+.device-screen img{width:76%;padding:5px;object-fit:contain;image-rendering:auto;aspect-ratio:1;border-radius:13px}
+#about .portrait-frame,.gallery-card{isolation:isolate}
+.portrait-frame img,.gallery-card img{image-rendering:auto;filter:none}
+.gallery-card img{object-fit:contain;background:#171517}
+.gallery-card:hover img{transform:none}
+.gallery-card{aspect-ratio:3/4}
+.floating-social{gap:8px;inset-inline-end:14px;bottom:max(14px,env(safe-area-inset-bottom))}
+.floating-social .float{width:46px;height:46px}
+.floating-social .float svg{width:25px;height:25px}
+@media(max-width:900px){.hero-grid{min-height:0;padding-block:38px 28px;gap:12px}.tech-stage{min-height:420px}.top .nav{min-height:64px}.top .links{top:calc(100% + 7px)}}
+@media(max-width:520px){.top .nav{min-height:60px;gap:7px}.top .brand{max-width:none;min-width:0;flex:1;gap:7px;font-size:clamp(11px,3.2vw,13px)}.top .brand img{width:34px;height:34px;flex:none}.top .brand small{font-size:8px;letter-spacing:1px}.top .controls{gap:6px}.top .menu{padding:7px 10px;min-height:38px}.top .language-trigger{padding:7px 8px;min-height:38px;font-size:11px;gap:4px}.top .language-trigger svg:first-child{width:15px;height:15px}.top .language-trigger svg:last-child{width:12px}.hero-grid{padding-block:27px 19px;gap:0}.hero-location{font-size:12px;gap:6px}.hero-location svg{width:15px;height:15px;margin-top:2px}.hero-location .loc-lines{column-gap:5px}.hero-location .loc-street:before{margin-inline-end:5px}.hero h1{font-size:clamp(34px,10.2vw,55px);margin-top:14px;margin-bottom:12px}.hero h2{font-size:23px}.hero p{font-size:14px;margin-block:12px 17px;line-height:1.85}.hero .actions{gap:6px;max-width:none;margin-top:15px}.hero .actions .btn{padding:9px 5px;min-height:43px;gap:4px;font-size:clamp(10px,3.2vw,12px);border-radius:8px}.hero .actions .btn svg{width:16px;height:16px}.tech-stage{min-height:335px;margin-top:4px}.kinetic-phone{width:145px}.service-chip{font-size:10px;padding:8px;gap:5px}.service-chip.c0{top:14%}.service-chip.c1{top:28%}.service-chip.c2{bottom:22%}.service-chip.c3{bottom:13%}.tech-caption{bottom:1px}.floating-social{gap:7px;inset-inline-end:12px}.floating-social .float{width:43px;height:43px}.floating-social .float svg{width:23px;height:23px}.section{scroll-margin-top:8px}}
+@media(max-width:340px){.hero .actions .btn{gap:3px;padding-inline:3px;font-size:10px}.hero .actions .btn svg{width:14px;height:14px}.top .brand small{letter-spacing:.3px}.top .language-trigger{padding-inline:6px}}
